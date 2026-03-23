@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BGMI Style Background</title>
+
+    <style>
+        @font-face {
+            font-family: head;
+            src: url("./head.ttf");
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            cursor: none;
+        }
+body{
+    overflow-x: hidden;
+}
+        .box1 {
+            padding: 20px;
+            width: 100%;
+            height: 100px;
+            background-color: rgba(0, 0, 0, 0.247);
+            display: flex;
+            justify-content: space-between;
+
+        }
+
+        #nav {
+            font-family: head;
+            line-height: 5px;
+
+            letter-spacing: 1px;
+            padding: 20px;
+            width: 90%;
+            height: 5px;
+            font-size: 15px;
+            color: aliceblue;
+            display: flex;
+            justify-content: space-evenly
+        }
+
+        .box2 {
+            /* overflow: hidden; */
+            height: 100%;
+            width: 100%;
+            position: absolute;
+            z-index: -2;
+           
+        }
+
+        .filter {
+            position: absolute;
+            top: 0;
+            z-index: 1;
+            width: 100%;
+            height: 100vh;
+
+
+            background-color: rgba(32, 31, 31, 0.521);
+
+        }
+
+        #text1 {
+            font-size: 110px;
+            display: flex;
+            font-family: head;
+            letter-spacing: 3px;
+            color: rgb(238, 238, 238);
+
+            z-index: 2;
+            /* font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif; */
+
+        }
+
+        .b1 {
+            height: 100%;
+            width: 150px;
+            cursor: pointer;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-color: goldenrod;
+        }
+
+        #nav2 {
+
+            display: flex;
+            justify-content: end;
+            /* background-color: blue; */
+        }
+
+        .dw {
+            display: flex;
+            justify-content: space-between;
+            height: 100%;
+            width: 20%;
+            /* background-color: rgba(0, 255, 255, 0.308); */
+
+
+        }
+
+        .box3 {
+            position: absolute;
+            z-index: 3;
+            width: 50%;
+            height: 50%;
+            /* background-color: rgba(0, 255, 255, 0.486); */
+            top: 30%;
+            /* right: 10%; */
+            padding-left: 5%;
+
+        }
+
+        .left {
+            width: 50%;
+            display: flex;
+            justify-content: space-between;
+        }
+
+
+
+        #text1 {
+
+            /* justify-content: center; */
+        }
+
+        .LG {
+            height: 100%;
+            width: 20%;
+            background-color: brown;
+            /* display: flex;
+            justify-content: center; */
+        }
+
+        .img1 {
+            cursor: pointer;
+        }
+
+        /* #box4 {
+            z-index: 2;
+            width: 100%;
+            height: 100%;
+            background-color: red;
+        } */
+
+        #page2 {
+            /* position: absolute; */
+            /* justify-items: center; */
+            width: 100%;
+            height: 100vh;
+            background: url("./bgmi4.jpg");
+            background-size: cover;
+            background-position: center;
+            
+        }
+        #page1 {
+          
+            width: 100vw;
+            height:100vh;
+   
+        }
+
+        /* .page3 {
+            position: absolute;
+            justify-items: center;
+            width: 90%;
+            height: 100vh;
+            background-color: rgb(11, 75, 50);
+        } */
+
+        .main {
+            width: 100%;
+            height: 100vh;
+            /* background-color: salmon; */
+        }
+
+        #dot {
+            position: absolute;
+            z-index: 20;
+            cursor: none;
+            /* background: url("./gunlogo.png"); */
+            /* background-image: url("./gunlogo.png"); */
+            width: 30px;
+            height: 30px;
+            /* background-color: #5a0e0e; */
+            border-radius: 50%;
+
+        }
+        #page3{
+                width: 100vw;
+            height:100vh;
+        background: salmon
+;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="main">
+
+        <div class="box2">
+            <div class="filter"></div>
+            <video src="./call-of-duty-mobile (1).mp4" autoplay loop muted width="100%"></video>
+
+        </div>
+        <div id="page1">
+              <div class="box1">
+            <div class="left">
+                <img id="img" src="./logo.png" alt="">
+
+                <div id="nav">
+
+                    <h1>HOME</h1>
+                    <h1>NEW</h1>
+                    <h1>SUPPORT</h1>
+                    <h1>ESPORT</h1>
+                    <h1>GAME RESPONSIBILITY</h1>
+                </div>
+
+
+            </div>
+            <div id="nav2">
+                <img src="sns_d_w.png" alt="">
+                <img src="sns_f_w.png" alt="">
+                <img src="sns_i.png" alt="">
+                <img src="sns_y.png" alt="">
+            </div>
+
+            <div class="dw">
+                <div class="b1">IOS DOWNLOAD</div>
+                <div class="b1">ADS DOWNLOAD</div>
+            </div>
+          
+
+
+
+
+        </div>
+
+        <div class="box3">
+            <h1 id="text1">INDIA KA <br>BATTLEGROUND</h1>
+            <div class="img1"><img src="./APP_STORE.png" alt="">
+                <a target="_blank " href="https://play.google.com/store/apps/details?id=com.pubg.imobile&hl=en-US"><img
+                        src="./btn_googleplay_202.png" alt=""></a>
+
+
+
+
+            </div>
+        </div> 
+    </div>
+    <div id="dot">
+        <img src="./gunlogo.png" alt="" width="80px">
+
+    </div>
+     
+        <div id="page2">
+            <!-- <img src="./bgmi2.jpg" alt=""> -->
+    
+        </div>
+        <div id="page3">
+            <!-- <img src="./bgmi4.jpg" alt=""> -->
+        </div>
+        <!-- <div id="page4">
+            <img src="./bgmi5.jpg" alt="">
+        </div> -->
+    </div>
+</body>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/gsap.min.js"
+    integrity="sha512-NcZdtrT77bJr4STcmsGAESr06BYGE8woZdSdEgqnpyqac7sugNO+Tr4bGwGF3MsnEkGKhU2KL2xh6Ec+BqsaHA=="
+    crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+<script>
+    dot = document.getElementById("dot")
+    document.addEventListener("mousemove", (cur) => {
+
+        // console.log(cur);
+
+
+        gsap.to(dot, {
+
+            x: cur.x - 100,
+            y: cur.y - 580,
+        })
+    })
+
+
+
+</script>
+
+
+
+
+</html>
